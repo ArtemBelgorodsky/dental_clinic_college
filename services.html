@@ -1,0 +1,849 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Услуги - ДентаЛайф | Полный спектр стоматологических услуг в Новочеркасске</title>
+    <meta name="description" content="Полный спектр стоматологических услуг: имплантация, эстетическая стоматология, ортодонтия, терапия, хирургия. Современное оборудование и опытные врачи.">
+    <meta name="keywords" content="стоматологические услуги, имплантация зубов, отбеливание, брекеты, лечение зубов, стоматолог Новочеркасск">
+    
+    <!-- Schema.org микроразметка для услуг -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "MedicalBusiness",
+        "name": "ДентаЛайф",
+        "medicalSpecialty": "Dental",
+        "hasOfferCatalog": {
+            "@type": "OfferCatalog",
+            "name": "Стоматологические услуги",
+            "itemListElement": [
+                {
+                    "@type": "Offer",
+                    "itemOffered": {
+                        "@type": "Service",
+                        "name": "Имплантация зубов",
+                        "description": "Восстановление зубов с помощью имплантов ведущих мировых производителей"
+                    }
+                },
+                {
+                    "@type": "Offer",
+                    "itemOffered": {
+                        "@type": "Service",
+                        "name": "Эстетическая стоматология",
+                        "description": "Создание идеальной улыбки с помощью виниров, отбеливания и реставрации"
+                    }
+                }
+            ]
+        }
+    }
+    </script>
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Styles -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header" id="header">
+        <div class="container">
+            <div class="header__content">
+                <div class="header__logo">
+                    <a href="index.html" class="logo">ДентаЛайф</a>
+                </div>
+                
+                <nav class="header__nav" id="nav">
+                    <ul class="nav__list">
+                        <li class="nav__item"><a href="index.html" class="nav__link">Главная</a></li>
+                        <li class="nav__item"><a href="services.html" class="nav__link active">Услуги</a></li>
+                        <li class="nav__item"><a href="index.html#about" class="nav__link">О клинике</a></li>
+                        <li class="nav__item"><a href="index.html#doctors" class="nav__link">Врачи</a></li>
+                        <li class="nav__item"><a href="index.html#reviews" class="nav__link">Отзывы</a></li>
+                        <li class="nav__item"><a href="index.html#contacts" class="nav__link">Контакты</a></li>
+                    </ul>
+                </nav>
+                
+                <div class="header__actions">
+                    <a href="tel:+78635234567" class="header__phone">+7 (8635) 23-45-67</a>
+                    <button class="btn btn--primary" data-modal="appointment">Записаться</button>
+                    <button class="header__menu-toggle" id="menu-toggle">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="page-hero">
+        <div class="container">
+            <div class="page-hero__content">
+                <nav class="breadcrumb">
+                    <a href="index.html">Главная</a>
+                    <span class="breadcrumb__separator">/</span>
+                    <span>Услуги</span>
+                </nav>
+                
+                <h1 class="page-hero__title">Наши услуги</h1>
+                <p class="page-hero__subtitle">
+                    Полный спектр стоматологических услуг с использованием 
+                    самых современных технологий и материалов
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Tabs Section -->
+    <section class="services-tabs">
+        <div class="container">
+            <!-- Tab Navigation -->
+            <div class="tabs__nav" id="services-tabs-nav">
+                <button class="tab__btn active" data-tab="therapy">
+                    <span class="tab__icon">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                            <rect x="2" y="6" width="20" height="12" rx="2" stroke="currentColor" stroke-width="2"/>
+                            <path d="M8 10H16" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                            <path d="M10 14H14" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                        </svg>
+                    </span>
+                    <span class="tab__text">Терапия</span>
+                </button>
+                
+                <button class="tab__btn" data-tab="surgery">
+                    <span class="tab__icon">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                            <path d="M12 2L2 7L12 12L22 7L12 2Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            <path d="M2 17L12 22L22 17" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            <path d="M2 12L12 17L22 12" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                    </span>
+                    <span class="tab__text">Хирургия</span>
+                </button>
+                
+                <button class="tab__btn" data-tab="orthodontics">
+                    <span class="tab__icon">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                            <circle cx="12" cy="12" r="3" stroke="currentColor" stroke-width="2"/>
+                            <path d="M12 1V3" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                            <path d="M12 21V23" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                            <path d="M4.22 4.22L5.64 5.64" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                            <path d="M18.36 18.36L19.78 19.78" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                            <path d="M1 12H3" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                            <path d="M21 12H23" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                            <path d="M4.22 19.78L5.64 18.36" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                            <path d="M18.36 5.64L19.78 4.22" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                        </svg>
+                    </span>
+                    <span class="tab__text">Ортодонтия</span>
+                </button>
+                
+                <button class="tab__btn" data-tab="aesthetic">
+                    <span class="tab__icon">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                            <path d="M14 2H6C5.46957 2 4.96086 2.21071 4.58579 2.58579C4.21071 2.96086 4 3.46957 4 4V20C4 20.5304 4.21071 21.0391 4.58579 21.4142C4.96086 21.7893 5.46957 22 6 22H18C18.5304 22 19.0391 21.7893 19.4142 21.4142C19.7893 21.0391 20 20.5304 20 20V8L14 2Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            <polyline points="14,2 14,8 20,8" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                    </span>
+                    <span class="tab__text">Эстетика</span>
+                </button>
+                
+                <button class="tab__btn" data-tab="hygiene">
+                    <span class="tab__icon">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                            <circle cx="12" cy="12" r="10" stroke="currentColor" stroke-width="2"/>
+                            <path d="M8 14S9.5 16 12 16S16 14 16 14" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            <line x1="9" y1="9" x2="9.01" y2="9" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            <line x1="15" y1="9" x2="15.01" y2="9" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                    </span>
+                    <span class="tab__text">Гигиена</span>
+                </button>
+            </div>
+
+            <!-- Tab Content -->
+            <div class="tabs__content">
+                <!-- Therapy Tab -->
+                <div class="tab__content active" id="therapy-content">
+                    <div class="tab__header">
+                        <h2 class="tab__title">Терапевтическая стоматология</h2>
+                        <p class="tab__description">
+                            Лечение кариеса, пульпита, периодонтита и других заболеваний зубов 
+                            с использованием современных пломбировочных материалов
+                        </p>
+                    </div>
+                    
+                    <div class="services-grid">
+                        <div class="service-card">
+                            <div class="service-card__icon">
+                                <svg width="48" height="48" viewBox="0 0 24 24" fill="none">
+                                    <rect x="2" y="6" width="20" height="12" rx="2" stroke="currentColor" stroke-width="2"/>
+                                    <path d="M8 10H16" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                                    <path d="M10 14H14" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                                </svg>
+                            </div>
+                            <h3 class="service-card__title">Лечение кариеса</h3>
+                            <p class="service-card__description">
+                                Современные методы лечения кариеса на любой стадии с применением 
+                                пломбировочных материалов последнего поколения
+                            </p>
+                            <ul class="service-card__features">
+                                <li>Эстетические пломбы</li>
+                                <li>Восстановление эмали</li>
+                                <li>Микропрепарирование</li>
+                                <li>Лечение под микроскопом</li>
+                            </ul>
+                            <div class="service-card__price">от 3 500 ₽</div>
+                            <button class="btn btn--outline" data-modal="appointment">Записаться</button>
+                        </div>
+                        
+                        <div class="service-card">
+                            <div class="service-card__icon">
+                                <svg width="48" height="48" viewBox="0 0 24 24" fill="none">
+                                    <path d="M12 2L2 7L12 12L22 7L12 2Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                    <path d="M2 17L12 22L22 17" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                    <path d="M2 12L12 17L22 12" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                </svg>
+                            </div>
+                            <h3 class="service-card__title">Лечение пульпита</h3>
+                            <p class="service-card__description">
+                                Эндодонтическое лечение корневых каналов с использованием 
+                                современных технологий и материалов
+                            </p>
+                            <ul class="service-card__features">
+                                <li>Лечение под микроскопом</li>
+                                <li>3D пломбирование каналов</li>
+                                <li>Однократовное лечение</li>
+                                <li>Повторное эндодонтическое лечение</li>
+                            </ul>
+                            <div class="service-card__price">от 8 000 ₽</div>
+                            <button class="btn btn--outline" data-modal="appointment">Записаться</button>
+                        </div>
+                        
+                        <div class="service-card">
+                            <div class="service-card__icon">
+                                <svg width="48" height="48" viewBox="0 0 24 24" fill="none">
+                                    <circle cx="12" cy="12" r="3" stroke="currentColor" stroke-width="2"/>
+                                    <path d="M12 1V3" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                                    <path d="M12 21V23" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                                    <path d="M4.22 4.22L5.64 5.64" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                                    <path d="M18.36 18.36L19.78 19.78" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                                    <path d="M1 12H3" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                                    <path d="M21 12H23" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                                    <path d="M4.22 19.78L5.64 18.36" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                                    <path d="M18.36 5.64L19.78 4.22" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                                </svg>
+                            </div>
+                            <h3 class="service-card__title">Реставрация зубов</h3>
+                            <p class="service-card__description">
+                                Восстановление формы и функции зубов с помощью композитных 
+                                материалов и современных технологий
+                            </p>
+                            <ul class="service-card__features">
+                                <li>Прямая реставрация</li>
+                                <li>Восстановление скола</li>
+                                <li>Изменение формы зуба</li>
+                                <li>Закрытие диастем</li>
+                            </ul>
+                            <div class="service-card__price">от 5 500 ₽</div>
+                            <button class="btn btn--outline" data-modal="appointment">Записаться</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Surgery Tab -->
+                <div class="tab__content" id="surgery-content">
+                    <div class="tab__header">
+                        <h2 class="tab__title">Хирургическая стоматология</h2>
+                        <p class="tab__description">
+                            Хирургические операции любой сложности: имплантация, удаление зубов, 
+                            костная пластика, пластика десны
+                        </p>
+                    </div>
+                    
+                    <div class="services-grid">
+                        <div class="service-card">
+                            <div class="service-card__icon">
+                                <svg width="48" height="48" viewBox="0 0 24 24" fill="none">
+                                    <path d="M12 2L2 7L12 12L22 7L12 2Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                    <path d="M2 17L12 22L22 17" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                    <path d="M2 12L12 17L22 12" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                </svg>
+                            </div>
+                            <h3 class="service-card__title">Имплантация зубов</h3>
+                            <p class="service-card__description">
+                                Восстановление утраченных зубов с помощью имплантов ведущих 
+                                мировых производителей с пожизненной гарантией
+                            </p>
+                            <ul class="service-card__features">
+                                <li>Nobel Biocare (Швейцария)</li>
+                                <li>Straumann (Швейцария)</li>
+                                <li>Одномоментная имплантация</li>
+                                <li>Имплантация с немедленной нагрузкой</li>
+                            </ul>
+                            <div class="service-card__price">от 50 000 ₽</div>
+                            <button class="btn btn--outline" data-modal="appointment">Записаться</button>
+                        </div>
+                        
+                        <div class="service-card">
+                            <div class="service-card__icon">
+                                <svg width="48" height="48" viewBox="0 0 24 24" fill="none">
+                                    <rect x="2" y="6" width="20" height="12" rx="2" stroke="currentColor" stroke-width="2"/>
+                                    <path d="M8 10H16" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                                    <path d="M10 14H14" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                                </svg>
+                            </div>
+                            <h3 class="service-card__title">Удаление зубов</h3>
+                            <p class="service-card__description">
+                                Атравматичное удаление зубов любой сложности с использованием 
+                                современных методик и обезболивания
+                            </p>
+                            <ul class="service-card__features">
+                                <li>Простое удаление</li>
+                                <li>Сложное удаление</li>
+                                <li>Удаление зубов мудрости</li>
+                                <li>Удаление под наркозом</li>
+                            </ul>
+                            <div class="service-card__price">от 3 000 ₽</div>
+                            <button class="btn btn--outline" data-modal="appointment">Записаться</button>
+                        </div>
+                        
+                        <div class="service-card">
+                            <div class="service-card__icon">
+                                <svg width="48" height="48" viewBox="0 0 24 24" fill="none">
+                                    <circle cx="12" cy="12" r="3" stroke="currentColor" stroke-width="2"/>
+                                    <path d="M12 1V3" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                                    <path d="M12 21V23" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                                    <path d="M4.22 4.22L5.64 5.64" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                                    <path d="M18.36 18.36L19.78 19.78" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                                    <path d="M1 12H3" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                                    <path d="M21 12H23" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                                    <path d="M4.22 19.78L5.64 18.36" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                                    <path d="M18.36 5.64L19.78 4.22" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                                </svg>
+                            </div>
+                            <h3 class="service-card__title">Костная пластика</h3>
+                            <p class="service-card__description">
+                                Восстановление костной ткани для создания оптимальных условий 
+                                для имплантации зубов
+                            </p>
+                            <ul class="service-card__features">
+                                <li>Аутотрансплантация</li>
+                                <li>Синус-лифтинг</li>
+                                <li>Направленная костная регенерация</li>
+                                <li>Забор костных блоков</li>
+                            </ul>
+                            <div class="service-card__price">от 25 000 ₽</div>
+                            <button class="btn btn--outline" data-modal="appointment">Записаться</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Orthodontics Tab -->
+                <div class="tab__content" id="orthodontics-content">
+                    <div class="tab__header">
+                        <h2 class="tab__title">Ортодонтия</h2>
+                        <p class="tab__description">
+                            Исправление прикуса и выравнивание зубов с помощью современных 
+                            брекет-систем и элайнеров
+                        </p>
+                    </div>
+                    
+                    <div class="services-grid">
+                        <div class="service-card">
+                            <div class="service-card__icon">
+                                <svg width="48" height="48" viewBox="0 0 24 24" fill="none">
+                                    <circle cx="12" cy="12" r="3" stroke="currentColor" stroke-width="2"/>
+                                    <path d="M12 1V3" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                                    <path d="M12 21V23" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                                    <path d="M4.22 4.22L5.64 5.64" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                                    <path d="M18.36 18.36L19.78 19.78" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                                    <path d="M1 12H3" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                                    <path d="M21 12H23" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                                    <path d="M4.22 19.78L5.64 18.36" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                                    <path d="M18.36 5.64L19.78 4.22" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                                </svg>
+                            </div>
+                            <h3 class="service-card__title">Металлические брекеты</h3>
+                            <p class="service-card__description">
+                                Классические металлические брекеты Damon Q - эффективное 
+                                исправление прикуса по доступной цене
+                            </p>
+                            <ul class="service-card__features">
+                                <li>Самолигирующие брекеты Damon</li>
+                                <li>Быстрое лечение</li>
+                                <li>Комфортное ношение</li>
+                                <li>Предсказуемый результат</li>
+                            </ul>
+                            <div class="service-card__price">от 80 000 ₽</div>
+                            <button class="btn btn--outline" data-modal="appointment">Записаться</button>
+                        </div>
+                        
+                        <div class="service-card">
+                            <div class="service-card__icon">
+                                <svg width="48" height="48" viewBox="0 0 24 24" fill="none">
+                                    <rect x="2" y="6" width="20" height="12" rx="2" stroke="currentColor" stroke-width="2"/>
+                                    <path d="M8 10H16" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                                    <path d="M10 14H14" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                                </svg>
+                            </div>
+                            <h3 class="service-card__title">Керамические брекеты</h3>
+                            <p class="service-card__description">
+                                Эстетичные керамические брекеты Clarity Advanced - 
+                                незаметное исправление прикуса
+                            </p>
+                            <ul class="service-card__features">
+                                <li>Незаметность на зубах</li>
+                                <li>Высокая прочность</li>
+                                <li>Устойчивость к окрашиванию</li>
+                                <li>Комфортное лечение</li>
+                            </ul>
+                            <div class="service-card__price">от 120 000 ₽</div>
+                            <button class="btn btn--outline" data-modal="appointment">Записаться</button>
+                        </div>
+                        
+                        <div class="service-card">
+                            <div class="service-card__icon">
+                                <svg width="48" height="48" viewBox="0 0 24 24" fill="none">
+                                    <path d="M14 2H6C5.46957 2 4.96086 2.21071 4.58579 2.58579C4.21071 2.96086 4 3.46957 4 4V20C4 20.5304 4.21071 21.0391 4.58579 21.4142C4.96086 21.7893 5.46957 22 6 22H18C18.5304 22 19.0391 21.7893 19.4142 21.4142C19.7893 21.0391 20 20.5304 20 20V8L14 2Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                    <polyline points="14,2 14,8 20,8" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                </svg>
+                            </div>
+                            <h3 class="service-card__title">Элайнеры Invisalign</h3>
+                            <p class="service-card__description">
+                                Невидимое исправление прикуса с помощью прозрачных капп - 
+                                комфорт и эстетика на время лечения
+                            </p>
+                            <ul class="service-card__features">
+                                <li>Полная незаметность</li>
+                                <li>Съемные каппы</li>
+                                <li>Компьютерное планирование</li>
+                                <li>Быстрый результат</li>
+                            </ul>
+                            <div class="service-card__price">от 250 000 ₽</div>
+                            <button class="btn btn--outline" data-modal="appointment">Записаться</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Aesthetic Tab -->
+                <div class="tab__content" id="aesthetic-content">
+                    <div class="tab__header">
+                        <h2 class="tab__title">Эстетическая стоматология</h2>
+                        <p class="tab__description">
+                            Создание идеальной улыбки: отбеливание, виниры, реставрация, 
+                            пластика десны
+                        </p>
+                    </div>
+                    
+                    <div class="services-grid">
+                        <div class="service-card">
+                            <div class="service-card__icon">
+                                <svg width="48" height="48" viewBox="0 0 24 24" fill="none">
+                                    <circle cx="12" cy="12" r="3" stroke="currentColor" stroke-width="2"/>
+                                    <path d="M12 1V3" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                                    <path d="M12 21V23" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                                    <path d="M4.22 4.22L5.64 5.64" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                                    <path d="M18.36 18.36L19.78 19.78" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                                    <path d="M1 12H3" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                                    <path d="M21 12H23" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                                    <path d="M4.22 19.78L5.64 18.36" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                                    <path d="M18.36 5.64L19.78 4.22" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                                </svg>
+                            </div>
+                            <h3 class="service-card__title">Отбеливание Zoom 4</h3>
+                            <p class="service-card__description">
+                                Профессиональное отбеливание зубов по технологии Zoom 4 - 
+                                максимальный результат за одно посещение
+                            </p>
+                            <ul class="service-card__features">
+                                <li>Отбеливание за 1 сеанс</li>
+                                <li>Осветление до 8 тонов</li>
+                                <li>Защита эмали</li>
+                                <li>Долговечный результат</li>
+                            </ul>
+                            <div class="service-card__price">от 15 000 ₽</div>
+                            <button class="btn btn--outline" data-modal="appointment">Записаться</button>
+                        </div>
+                        
+                        <div class="service-card">
+                            <div class="service-card__icon">
+                                <svg width="48" height="48" viewBox="0 0 24 24" fill="none">
+                                    <rect x="2" y="6" width="20" height="12" rx="2" stroke="currentColor" stroke-width="2"/>
+                                    <path d="M8 10H16" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                                    <path d="M10 14H14" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                                </svg>
+                            </div>
+                            <h3 class="service-card__title">Виниры E-max</h3>
+                            <p class="service-card__description">
+                                Керамические виниры E-max - создание идеальной формы и цвета 
+                                зубов без обточки
+                            </p>
+                            <ul class="service-card__features">
+                                <li>Без обточки зубов</li>
+                                <li>Естественный вид</li>
+                                <li>Прочность и долговечность</li>
+                                <li>Устойчивость к окрашиванию</li>
+                            </ul>
+                            <div class="service-card__price">от 45 000 ₽</div>
+                            <button class="btn btn--outline" data-modal="appointment">Записаться</button>
+                        </div>
+                        
+                        <div class="service-card">
+                            <div class="service-card__icon">
+                                <svg width="48" height="48" viewBox="0 0 24 24" fill="none">
+                                    <path d="M14 2H6C5.46957 2 4.96086 2.21071 4.58579 2.58579C4.21071 2.96086 4 3.46957 4 4V20C4 20.5304 4.21071 21.0391 4.58579 21.4142C4.96086 21.7893 5.46957 22 6 22H18C18.5304 22 19.0391 21.7893 19.4142 21.4142C19.7893 21.0391 20 20.5304 20 20V8L14 2Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                    <polyline points="14,2 14,8 20,8" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                </svg>
+                            </div>
+                            <h3 class="service-card__title">Композитные виниры</h3>
+                            <p class="service-card__description">
+                                Быстрое преображение улыбки с помощью композитных виниров - 
+                                экономичная альтернатива керамике
+                            </p>
+                            <ul class="service-card__features">
+                                <li>Быстрое изготовление</li>
+                                <li>Доступная цена</li>
+                                <li>Возможность коррекции</li>
+                                <li>Естественный вид</li>
+                            </ul>
+                            <div class="service-card__price">от 20 000 ₽</div>
+                            <button class="btn btn--outline" data-modal="appointment">Записаться</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Hygiene Tab -->
+                <div class="tab__content" id="hygiene-content">
+                    <div class="tab__header">
+                        <h2 class="tab__title">Гигиена и профилактика</h2>
+                        <p class="tab__description">
+                            Профессиональная чистка зубов, профилактические программы и 
+                            обучение правильной гигиене полости рта
+                        </p>
+                    </div>
+                    
+                    <div class="services-grid">
+                        <div class="service-card">
+                            <div class="service-card__icon">
+                                <svg width="48" height="48" viewBox="0 0 24 24" fill="none">
+                                    <circle cx="12" cy="12" r="3" stroke="currentColor" stroke-width="2"/>
+                                    <path d="M12 1V3" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                                    <path d="M12 21V23" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                                    <path d="M4.22 4.22L5.64 5.64" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                                    <path d="M18.36 18.36L19.78 19.78" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                                    <path d="M1 12H3" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                                    <path d="M21 12H23" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                                    <path d="M4.22 19.78L5.64 18.36" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                                    <path d="M18.36 5.64L19.78 4.22" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                                </svg>
+                            </div>
+                            <h3 class="service-card__title">Профессиональная чистка</h3>
+                            <p class="service-card__description">
+                                Комплексная чистка зубов с использованием ультразвука и 
+                                системы Air Flow для удаления зубного камня и налета
+                            </p>
+                            <ul class="service-card__features">
+                                <li>Ультразвуковая чистка</li>
+                                <li>Air Flow</li>
+                                <li>Полировка зубов</li>
+                                <li>Реминерализация эмали</li>
+                            </ul>
+                            <div class="service-card__price">от 3 500 ₽</div>
+                            <button class="btn btn--outline" data-modal="appointment">Записаться</button>
+                        </div>
+                        
+                        <div class="service-card">
+                            <div class="service-card__icon">
+                                <svg width="48" height="48" viewBox="0 0 24 24" fill="none">
+                                    <rect x="2" y="6" width="20" height="12" rx="2" stroke="currentColor" stroke-width="2"/>
+                                    <path d="M8 10H16" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                                    <path d="M10 14H14" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                                </svg>
+                            </div>
+                            <h3 class="service-card__title">Фторирование</h3>
+                            <p class="service-card__description">
+                                Укрепление зубной эмали с помощью фторсодержащих препаратов 
+                                для профилактики кариеса
+                            </p>
+                            <ul class="service-card__features">
+                                <li>Глубокое фторирование</li>
+                                <li>Укрепление эмали</li>
+                                <li>Снижение чувствительности</li>
+                                <li>Профилактика кариеса</li>
+                            </ul>
+                            <div class="service-card__price">от 2 000 ₽</div>
+                            <button class="btn btn--outline" data-modal="appointment">Записаться</button>
+                        </div>
+                        
+                        <div class="service-card">
+                            <div class="service-card__icon">
+                                <svg width="48" height="48" viewBox="0 0 24 24" fill="none">
+                                    <path d="M14 2H6C5.46957 2 4.96086 2.21071 4.58579 2.58579C4.21071 2.96086 4 3.46957 4 4V20C4 20.5304 4.21071 21.0391 4.58579 21.4142C4.96086 21.7893 5.46957 22 6 22H18C18.5304 22 19.0391 21.7893 19.4142 21.4142C19.7893 21.0391 20 20.5304 20 20V8L14 2Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                    <polyline points="14,2 14,8 20,8" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                </svg>
+                            </div>
+                            <h3 class="service-card__title">Герметизация фиссур</h3>
+                            <p class="service-card__description">
+                                Профилактическая процедура для защиты жевательных зубов 
+                                от кариеса путем запечатывания фиссур
+                            </p>
+                            <ul class="service-card__features">
+                                <li>Защита от кариеса</li>
+                                <li>Долговременная профилактика</li>
+                                <li>Безболезненность</li>
+                                <li>Для детей и взрослых</li>
+                            </ul>
+                            <div class="service-card__price">от 1 500 ₽</div>
+                            <button class="btn btn--outline" data-modal="appointment">Записаться</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta">
+        <div class="container">
+            <div class="cta__content">
+                <h2 class="cta__title">Нужна консультация специалиста?</h2>
+                <p class="cta__subtitle">
+                    Запишитесь на бесплатную консультацию и получите персональный план лечения
+                </p>
+                <button class="btn btn--primary btn--large" data-modal="appointment">
+                    Записаться на консультацию
+                </button>
+                <p class="cta__note">Или позвоните нам: <a href="tel:+74951234567" class="cta__phone">+7 (495) 123-45-67</a></p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer__content">
+                <div class="footer__section">
+                    <div class="footer__logo">
+                        <span class="logo">ДентаЛайф</span>
+                    </div>
+                    <p class="footer__description">
+                        Современная стоматология премиум-класса. 
+                        Заботимся о вашей улыбке уже 15 лет.
+                    </p>
+                </div>
+                
+                <div class="footer__section">
+                    <h4 class="footer__title">Навигация</h4>
+                    <ul class="footer__links">
+                        <li><a href="index.html">Главная</a></li>
+                        <li><a href="services.html">Услуги</a></li>
+                        <li><a href="index.html#about">О клинике</a></li>
+                        <li><a href="index.html#doctors">Врачи</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer__section">
+                    <h4 class="footer__title">Контакты</h4>
+                    <ul class="footer__contacts">
+                        <li>г. Новочеркасск, ул. Платовская, д. 10</li>
+                        <li><a href="tel:+78635234567">+7 (8635) 23-45-67</a></li>
+                        <li><a href="mailto:info@identalife.ru">info@identalife.ru</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer__section">
+                    <h4 class="footer__title">Часы работы</h4>
+                    <ul class="footer__schedule">
+                        <li>Пн-Пт: 09:00 - 21:00</li>
+                        <li>Сб: 10:00 - 18:00</li>
+                        <li>Вс: выходной</li>
+                    </ul>
+                    <button class="btn btn--secondary" data-modal="callback">Обратный звонок</button>
+                </div>
+            </div>
+            
+            <div class="footer__bottom">
+                <p>&copy; 2025 ДентаЛайф. Все права защищены.</p>
+                <div class="footer__legal">
+                    <a href="#">Политика конфиденциальности</a>
+                    <span>•</span>
+                    <a href="#">Пользовательское соглашение</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Modals -->
+    <div class="modal" id="appointment-modal">
+        <div class="modal__overlay">
+            <div class="modal__content class="modal__">
+                <button class="modal__close" data-modal-close>×</button>
+                <h3 class="modal__title">Запись на прием</h3>
+                <form class="modal__form" id="appointment-form">
+                    <div class="form__group">
+                        <label for="appointment-name" class="form__label">Ваше имя *</label>
+                        <input type="text" id="appointment-name" name="name" class="form__input" required>
+                    </div>
+                    
+                    <div class="form__group">
+                        <label for="appointment-phone" class="form__label">Телефон *</label>
+                        <input type="tel" id="appointment-phone" name="phone" class="form__input" placeholder="+7 (___) ___-__-__" required>
+                    </div>
+                    
+                    <div class="form__group">
+                        <label for="appointment-service" class="form__label">Услуга</label>
+                        <select id="appointment-service" name="service" class="form__select">
+                            <option value="">Выберите услугу</option>
+                            <option value="consultation">Консультация</option>
+                            <option value="implantation">Имплантация</option>
+                            <option value="aesthetic">Эстетическая стоматология</option>
+                            <option value="orthodontics">Исправление прикуса</option>
+                            <option value="hygiene">Гигиена и профилактика</option>
+                            <option value="therapy">Терапевтическое лечение</option>
+                            <option value="surgery">Хирургическое лечение</option>
+                        </select>
+                    </div>
+                    
+                    <div class="form__group">
+                        <label for="appointment-date" class="form__label">Желаемая дата</label>
+                        <input type="date" id="appointment-date" name="date" class="form__input">
+                    </div>
+                    
+                    <div class="form__group">
+                        <label for="appointment-comment" class="form__label">Комментарий</label>
+                        <textarea id="appointment-comment" name="comment" class="form__textarea" rows="3" placeholder="Опишите вашу проблему или пожелания"></textarea>
+                    </div>
+                    
+                    <div class="form__group form__group--checkbox">
+                        <label class="form__checkbox-label">
+                            <input type="checkbox" name="privacy" class="form__checkbox" required>
+                            <span class="form__checkbox-text">
+                                Согласен с <a href="#" target="_blank">политикой конфиденциальности</a>
+                            </span>
+                        </label>
+                    </div>
+                    
+                    <button type="submit" class="btn btn--primary btn--full">Записаться на консультацию</button>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <div class="modal" id="callback-modal">
+        <div class="modal__overlay">
+            <div class="modal__content">
+                <button class="modal__close" data-modal-close>×</button>
+                <h3 class="modal__title">Обратный звонок</h3>
+                <form class="modal__form" id="callback-form">
+                    <div class="form__group">
+                        <label for="callback-name" class="form__label">Ваше имя *</label>
+                        <input type="text" id="callback-name" name="name" class="form__input" required>
+                    </div>
+                    
+                    <div class="form__group">
+                        <label for="callback-phone" class="form__label">Телефон *</label>
+                        <input type="tel" id="callback-phone" name="phone" class="form__input" placeholder="+7 (___) ___-__-__" required>
+                    </div>
+                    
+                    <div class="form__group">
+                        <label for="callback-time" class="form__label">Удобное время для звонка</label>
+                        <select id="callback-time" name="time" class="form__select">
+                            <option value="any">В любое время</option>
+                            <option value="morning">Утром (09:00-12:00)</option>
+                            <option value="afternoon">Днем (12:00-17:00)</option>
+                            <option value="evening">Вечером (17:00-21:00)</option>
+                        </select>
+                    </div>
+                    
+                    <div class="form__group form__group--checkbox">
+                        <label class="form__checkbox-label">
+                            <input type="checkbox" name="privacy" class="form__checkbox" required>
+                            <span class="form__checkbox-text">
+                                Согласен с <a href="#" target="_blank">политикой конфиденциальности</a>
+                            </span>
+                        </label>
+                    </div>
+                    
+                    <button type="submit" class="btn btn--primary btn--full">Заказать звонок</button>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <!-- Success Modal -->
+    <div class="modal" id="success-modal">
+        <div class="modal__overlay">
+            <div class="modal__content modal__content--success">
+                <button class="modal__close" data-modal-close>×</button>
+                <div class="success__icon">
+                    <svg width="64" height="64" viewBox="0 0 24 24" fill="none">
+                        <path d="M9 12L11 14L15 10" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        <circle cx="12" cy="12" r="10" stroke="currentColor" stroke-width="2"/>
+                    </svg>
+                </div>
+                <h3 class="modal__title">Спасибо за обращение!</h3>
+                <p class="modal__message">Мы свяжемся с вами в ближайшее время для подтверждения записи.</p>
+                <button class="btn btn--primary" data-modal-close>Закрыть</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Scripts -->
+    <script src="js/script.js"></script>
+    <script>
+        // Tabs functionality for services page
+        class ServicesTabs {
+            constructor() {
+                this.init();
+            }
+
+            init() {
+                this.setupTabNavigation();
+            }
+
+            setupTabNavigation() {
+                const tabButtons = document.querySelectorAll('.tab__btn');
+                const tabContents = document.querySelectorAll('.tab__content');
+
+                tabButtons.forEach(button => {
+                    button.addEventListener('click', () => {
+                        const targetTab = button.getAttribute('data-tab');
+                        this.switchTab(targetTab);
+                    });
+                });
+            }
+
+            switchTab(targetTab) {
+                // Remove active class from all tabs and contents
+                document.querySelectorAll('.tab__btn').forEach(btn => {
+                    btn.classList.remove('active');
+                });
+
+                document.querySelectorAll('.tab__content').forEach(content => {
+                    content.classList.remove('active');
+                });
+
+                // Add active class to target tab and content
+                const targetButton = document.querySelector(`[data-tab="${targetTab}"]`);
+                const targetContent = document.getElementById(`${targetTab}-content`);
+
+                if (targetButton && targetContent) {
+                    targetButton.classList.add('active');
+                    targetContent.classList.add('active');
+                }
+            }
+        }
+
+        // Initialize tabs when DOM is loaded
+        document.addEventListener('DOMContentLoaded', () => {
+            new ServicesTabs();
+        });
+    </script>
+</body>
+</html>
